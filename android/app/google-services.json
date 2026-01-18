@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "44430608708",
+    "project_id": "rcg24-721c0",
+    "storage_bucket": "rcg24-721c0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44430608708:android:c6a13424b47dc6c02d6f11",
+        "android_client_info": {
+          "package_name": "com.rotaractgandhidham"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "44430608708-1ndm7ki8nqsaeq2dfp6smje3vopdp08n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxC1DR08auurFsmCfzSnFVY-l9z3d24hA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "44430608708-1ndm7ki8nqsaeq2dfp6smje3vopdp08n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
